@@ -50,7 +50,7 @@ import {
   Clock
 } from 'lucide-react';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3002/api';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api';
 
 const CATEGORIES = {
   hackathon: { label: 'Hackathon', color: 'bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-200' },

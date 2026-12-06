@@ -9,8 +9,10 @@ import {
 } from '@/components/ui/dropdown-menu';
 import { ThemeSwitcher } from "@/components/theme-switcher";
 import { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 export function Header({ sidebarOpen = true, onToggleSidebar }) {
+  const navigate = useNavigate();
   // Trigger re-renders when the user object in localStorage updates
   const [userVersion, setUserVersion] = useState(0);
   useEffect(() => {
@@ -45,6 +47,13 @@ export function Header({ sidebarOpen = true, onToggleSidebar }) {
     '';
 
   const avatarSrc = imageUrl || "/avatars/admin.png";
+
+  const handleLogout = () => {
+    localStorage.removeItem('authToken');
+    localStorage.removeItem('user');
+    localStorage.removeItem('role');
+    navigate('/login', { replace: true });
+  };
 
   // Compute initials for fallback (FN LN | name | email)
   const firstInitial = (storedUser.firstName?.[0] || storedUser.name?.split(' ')?.[0]?.[0] || storedUser.collegeEmail?.[0] || 'U').toUpperCase();
@@ -83,9 +92,7 @@ export function Header({ sidebarOpen = true, onToggleSidebar }) {
             </Button>
           </DropdownMenuTrigger>
           <DropdownMenuContent className="w-57" align="end">
-            <DropdownMenuItem>Profile</DropdownMenuItem>
-            <DropdownMenuItem>Settings</DropdownMenuItem>
-            <DropdownMenuItem className="text-red-600">Logout</DropdownMenuItem>
+            <DropdownMenuItem className="text-red-600" onSelect={handleLogout}>Logout</DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
         <ThemeSwitcher />

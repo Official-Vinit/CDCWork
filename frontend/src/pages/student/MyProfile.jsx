@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/button';
 import { X } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3002/api';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api';
 
 export default function MyProfile() {
   const [profile, setProfile] = useState(null);

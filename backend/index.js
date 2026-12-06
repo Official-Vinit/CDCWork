@@ -50,4 +50,6 @@ app.use('/api/departments', departmentRoutes);
 app.use('/api/attendance', attendanceRoutes);
 app.use('/api/calendar', calendarRoutes);
 
-app.listen(PORT);
+app.listen(PORT, '0.0.0.0', () => {
+    console.log(`CDC API listening on port ${PORT}`);
+});

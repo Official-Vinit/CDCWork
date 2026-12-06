@@ -3,7 +3,7 @@ import { endOfMonth, startOfMonth } from 'date-fns';
 import axios from 'axios';
 import { toast } from 'sonner';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3002/api';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api';
 const DAY_IN_MS = 24 * 60 * 60 * 1000;
 
 const toISO = (date) => date.toISOString();

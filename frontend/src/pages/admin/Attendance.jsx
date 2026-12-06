@@ -41,7 +41,7 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3002/api';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api';
 const POLL_INTERVAL_MS = 5000;
 const REFRESH_INTERVAL_OPTIONS = [30, 45, 60, 90];
 

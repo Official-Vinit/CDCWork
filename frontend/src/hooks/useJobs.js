@@ -4,7 +4,7 @@ import { toast } from 'sonner';
 import axios from 'axios';
 import * as api from '../services/api';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3002/api';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api';
 
 export function useJobs() {
   const [jobs, setJobs] = useState({ private: [], public: [] });
