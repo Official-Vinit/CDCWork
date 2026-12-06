@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 124" fill="none">
+  <defs><linearGradient id="brand" x1="8" y1="6" x2="104" y2="104" gradientUnits="userSpaceOnUse"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#0F9F9A"/></linearGradient></defs>
+  <rect x="8" y="8" width="108" height="108" rx="31" fill="url(#brand)"/>
+  <path d="M35 85V39h25a18 18 0 0 1 0 36H54" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m62 84 13-13 9 9 15-19M91 61h12v12" stroke="#D9FFF6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="66" fill="#14233F" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="43" font-weight="750" letter-spacing="-1.5">Place<tspan fill="#2563EB">Mentor</tspan></text>
+  <text x="142" y="94" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="500" letter-spacing=".25">Placement Cell Management System</text>
+</svg>

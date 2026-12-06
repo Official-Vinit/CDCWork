@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { toast } from 'sonner';
-import collegeLogo from '../../assets/kprietLogo.png';
+import { BrandLockup } from '@/components/BrandLockup';
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api';
 
@@ -66,13 +66,11 @@ const LoginForm = () => {
         <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-background via-background/95 to-background p-4 text-foreground">
             <Card className="w-full max-w-md border border-border/60 bg-card/95 shadow-xl backdrop-blur">
                 <CardHeader className="space-y-1 text-center">
-                    <div className="flex justify-center mb-4">
-                        <img src={collegeLogo} alt="KPRIET Logo" className="h-16" />
+                    <div className="mb-4 flex justify-center">
+                        <BrandLockup />
                     </div>
-                    <CardTitle className="text-2xl font-bold">CDC Login</CardTitle>
-                    <CardDescription>
-                        KPR Institute of Engineering and Technology
-                    </CardDescription>
+                    <CardTitle className="text-2xl font-bold tracking-tight">Welcome back</CardTitle>
+                    <CardDescription>Sign in to your placement portal</CardDescription>
                 </CardHeader>
                 <form onSubmit={handleSubmit}>
                     <CardContent className="space-y-4">

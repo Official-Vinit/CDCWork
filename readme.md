@@ -1,6 +1,6 @@
-# CDC KPRIET Placement Portal
+# PlaceMentor
 
-React/Vite frontend and Express/MongoDB API for the CDC management system.
+Placement Cell Management System built with React, Vite, Express, and MongoDB.
 
 ## Run locally
 

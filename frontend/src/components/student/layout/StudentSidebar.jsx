@@ -1,5 +1,4 @@
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { useMemo } from 'react';
 import { cn } from '@/lib/utils';
 import {
   LayoutDashboard,
@@ -11,9 +10,7 @@ import {
   LogOut,
   QrCode
 } from 'lucide-react';
-import { useTheme } from '@/components/theme-provider';
-import kprietLogo from '@/assets/kprietLogo.png';
-import kprietLogoWhite from '@/assets/White_Logo.png';
+import { BrandLockup } from '@/components/BrandLockup';
 
 const navItems = [
   { name: 'Dashboard', href: '/student/dashboard', icon: LayoutDashboard },
@@ -28,9 +25,6 @@ const navItems = [
 export function StudentSidebar() {
   const navigate = useNavigate();
   const location = useLocation();
-  const { theme } = useTheme();
-
-  const activePath = useMemo(() => location.pathname, [location.pathname]);
 
   const handleLogout = () => {
     localStorage.removeItem('authToken');
@@ -38,33 +32,25 @@ export function StudentSidebar() {
     navigate('/login');
   };
 
-  // Choose logo based on theme
-  const logo = theme === 'dark' ? kprietLogoWhite : kprietLogo;
-
   return (
     <div className="flex h-full bg-white dark:bg-transparent">
       <div className="flex h-full w-full flex-col border-r border-gray-200 bg-white text-gray-900 dark:border-white/10 dark:bg-[#0f172a] dark:text-zinc-100">
-        <div className="flex h-16 items-center gap-3 px-4 border-b border-gray-200 dark:border-white/10">
-          <img 
-            src={logo} 
-            alt="KPRIET Logo" 
-            className="h-10 w-10 object-contain"
-          />
-          <h1 className="text-xl font-bold text-primary whitespace-nowrap dark:text-zinc-100">CDC KPRIET</h1>
+        <div className="flex h-[76px] items-center border-b border-gray-200 px-4 dark:border-white/10">
+          <BrandLockup />
         </div>
         <div className="flex flex-1 flex-col overflow-y-auto px-4 py-4">
           <nav className="flex-1 space-y-1">
             {navItems.map((item) => {
-              const isActive = activePath.startsWith(item.href);
+              const isActive = location.pathname === item.href || location.pathname.startsWith(`${item.href}/`);
               const Icon = item.icon;
               return (
                 <Link
                   key={item.name}
                   to={item.href}
                   className={cn(
-                    'flex items-center rounded-md px-3 py-2 text-sm font-medium transition-colors',
+                    'flex items-center rounded-lg px-3 py-2.5 text-sm font-medium transition-colors',
                     isActive
-                      ? 'bg-primary/10 text-primary dark:bg-primary/25 dark:text-zinc-100'
+                      ? 'bg-blue-50 text-blue-700 ring-1 ring-inset ring-blue-100 dark:bg-blue-400/15 dark:text-blue-200 dark:ring-blue-300/20'
                       : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-zinc-400 dark:hover:bg-[#182341] dark:hover:text-zinc-100'
                   )}
                 >

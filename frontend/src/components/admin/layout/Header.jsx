@@ -75,7 +75,7 @@ export function Header({ sidebarOpen = true, onToggleSidebar }) {
             {sidebarOpen ? <PanelLeftClose className="h-5 w-5" /> : <PanelLeftOpen className="h-5 w-5" />}
           </Button>
         )}
-        <span className="text-base font-semibold sm:text-lg">Admin Panel</span>
+        <span className="text-sm font-semibold tracking-wide text-slate-700 dark:text-slate-200 sm:text-base">Admin workspace</span>
       </div>
       <div className="flex items-center gap-2 sm:gap-4">
         <Button variant="ghost" size="icon" className="relative text-gray-600 hover:text-gray-900 dark:text-zinc-300 dark:hover:text-zinc-100">

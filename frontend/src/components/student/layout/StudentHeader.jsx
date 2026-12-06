@@ -101,7 +101,7 @@ export function StudentHeader({ sidebarOpen = true, onToggleSidebar }) {
             {sidebarOpen ? <PanelLeftClose className="h-5 w-4" /> : <PanelLeftOpen className="h-5 w-5" />}
           </Button>
         )}
-        <span className="text-base font-semibold sm:text-lg">Student Portal</span>
+        <span className="text-sm font-semibold tracking-wide text-slate-700 dark:text-slate-200 sm:text-base">Student workspace</span>
       </div>
       <div className="flex items-center gap-2 sm:gap-4">
         <Button
